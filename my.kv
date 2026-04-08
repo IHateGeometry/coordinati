@@ -1,0 +1,2456 @@
+<d1>:
+    FloatLayout:
+        id: pred
+        Label:
+            id: label0
+            size_hint: 1, 1
+            pos_hint: {'x': 0, 'y': 0}
+            canvas.before:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            font_name: 'Raleway-Medium.ttf'
+            id: label1
+            text: 'Объекты'
+            size_hint: 0.45 - 10 / root.ww(), 0.05 - 10 / root.hh()
+            pos_hint: {'x': 0.1 + 5 / root.ww(), 'y': 0.95 + 5 / root.hh()}
+            canvas.before:
+                Color:
+                    rgba: 0, 0.38, 0.39, 1
+                Line:
+                    width: 5
+                    rectangle: self.x, self.y, self.width, self.height
+
+                Color:
+                    rgba: 0, 0.48, 0.5, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+
+        Label:
+            font_name: 'Raleway-Medium.ttf'
+            id: label2
+            text: 'Добавить объекты'
+            size_hint: 0.45 - 10 / root.ww(), 0.05 - 10 / root.hh()
+            pos_hint: {'x': 0.55 + 5 / root.ww(), 'y': 0.95 + 5 / root.hh()}
+            canvas.before:
+                Color:
+                    rgba: 0, 0.38, 0.39, 1
+                Line:
+                    width: 5
+                    rectangle: self.x, self.y, self.width, self.height
+
+                Color:
+                    rgba: 0, 0.48, 0.5, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+
+        Button:
+            id: clear
+            size_hint: (0.45 - 8 / root.ww() - 0.002) / 2, 0.95 / 15 - 8 / root.hh()
+            pos_hint: {'x': 0.55 + 4 / root.ww() + 0.002, 'y': 4 / root.hh()}
+            text: 'Очистить'
+            on_press: root.clear()
+            background_normal: ''
+            background_color: 0.7, 0.87, 0.86, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 4
+                    rectangle: self.x, self.y, self.width, self.height
+
+        Button:
+            id: clear
+            size_hint: (0.45 - 8 / root.ww() - 0.002) / 2, 0.95 / 15 - 8 / root.hh()
+            pos_hint: {'x': 0.55 + 4 / root.ww() + 0.002 + (0.45 - 8 / root.ww() - 0.002) / 2, 'y': 4 / root.hh()}
+            text: 'Частично очистить'
+            on_press: root.partially_clear()
+            background_normal: ''
+            background_color: 0.7, 0.87, 0.86, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 4
+                    rectangle: self.x, self.y, self.width, self.height
+
+        Label:
+            id: gr1
+            size_hint: 0.1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 - 0.002}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr2
+            size_hint: 0.002, 0.95
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr3
+            size_hint: 0.0025, 1
+            pos_hint: {'x': 0.55, 'y': 0}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr11
+            size_hint: 1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 * 14 / 15}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr12
+            size_hint: 1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 * 13 / 15}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr13
+            size_hint: 1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 * 12 / 15}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr14
+            size_hint: 1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 * 11 / 15}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr15
+            size_hint: 1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 * 10 / 15}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr16
+            size_hint: 1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 * 9 / 15}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr17
+            size_hint: 1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 * 8 / 15}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr18
+            size_hint: 1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 * 7 / 15}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr19
+            size_hint: 1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 * 6 / 15}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr110
+            size_hint: 1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 * 5 / 15}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr111
+            size_hint: 1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 * 4 / 15}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr112
+            size_hint: 1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 * 3 / 15}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr113
+            size_hint: 1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 * 2 / 15}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr114
+            size_hint: 1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 * 1 / 15}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+
+        Label:
+            id: gr21
+            size_hint: 0.45, 0.002
+            pos_hint: {'x': 0.1, 'y': 0.95 * 15 / 15 - 0.95 / 15 / 2}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr22
+            size_hint: 0.45, 0.002
+            pos_hint: {'x': 0.1, 'y': 0.95 * 14 / 15 - 0.95 / 15 / 2}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr23
+            size_hint: 0.45, 0.002
+            pos_hint: {'x': 0.1, 'y': 0.95 * 13 / 15 - 0.95 / 15 / 2}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr24
+            size_hint: 0.45, 0.002
+            pos_hint: {'x': 0.1, 'y': 0.95 * 12 / 15 - 0.95 / 15 / 2}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr25
+            size_hint: 0.45, 0.002
+            pos_hint: {'x': 0.1, 'y': 0.95 * 11 / 15 - 0.95 / 15 / 2}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr26
+            size_hint: 0.45, 0.002
+            pos_hint: {'x': 0.1, 'y': 0.95 * 10 / 15 - 0.95 / 15 / 2}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr27
+            size_hint: 0.45, 0.002
+            pos_hint: {'x': 0.1, 'y': 0.95 * 9 / 15 - 0.95 / 15 / 2}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr28
+            size_hint: 0.45, 0.002
+            pos_hint: {'x': 0.1, 'y': 0.95 * 8 / 15 - 0.95 / 15 / 2}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr29
+            size_hint: 0.45, 0.002
+            pos_hint: {'x': 0.1, 'y': 0.95 * 7 / 15 - 0.95 / 15 / 2}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr210
+            size_hint: 0.45, 0.002
+            pos_hint: {'x': 0.1, 'y': 0.95 * 6 / 15 - 0.95 / 15 / 2}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr211
+            size_hint: 0.45, 0.002
+            pos_hint: {'x': 0.1, 'y': 0.95 * 5 / 15 - 0.95 / 15 / 2}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr212
+            size_hint: 0.45, 0.002
+            pos_hint: {'x': 0.1, 'y': 0.95 * 4 / 15 - 0.95 / 15 / 2}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr213
+            size_hint: 0.45, 0.002
+            pos_hint: {'x': 0.1, 'y': 0.95 * 3 / 15 - 0.95 / 15 / 2}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr214
+            size_hint: 0.45, 0.002
+            pos_hint: {'x': 0.1, 'y': 0.95 * 2 / 15 - 0.95 / 15 / 2}
+            canvas.before:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+
+        Button:
+            id: t11
+            size_hint: 0.1, 0.95 / 15
+            pos_hint: {'x': 0, 'y': 0.95 / 15 * 14}
+            text: root.d_text()[0][0]
+            background_color: 255, 255, 255, 1
+            color: 0, 0, 0, 1
+            on_press: root.clear2('t11')
+        Button:
+            id: t12
+            size_hint: 0.1, 0.95 / 15
+            pos_hint: {'x': 0, 'y': 0.95 / 15 * 13}
+            text: root.d_text()[1][0]
+            background_color: 255, 255, 255, 1
+            color: 0, 0, 0, 1
+            on_press: root.clear2('t12')
+        Button:
+            id: t13
+            size_hint: 0.1, 0.95 / 15
+            pos_hint: {'x': 0, 'y': 0.95 / 15 * 12}
+            text: root.d_text()[2][0]
+            background_color: 255, 255, 255, 1
+            color: 0, 0, 0, 1
+            on_press: root.clear2('t13')
+        Button:
+            id: t14
+            size_hint: 0.1, 0.95 / 15
+            pos_hint: {'x': 0, 'y': 0.95 / 15 * 11}
+            text: root.d_text()[3][0]
+            background_color: 255, 255, 255, 1
+            color: 0, 0, 0, 1
+            on_press: root.clear2('t14')
+        Button:
+            id: t15
+            size_hint: 0.1, 0.95 / 15
+            pos_hint: {'x': 0, 'y': 0.95 / 15 * 10}
+            text: root.d_text()[4][0]
+            background_color: 255, 255, 255, 1
+            color: 0, 0, 0, 1
+            on_press: root.clear2('t15')
+        Button:
+            id: t16
+            size_hint: 0.1, 0.95 / 15
+            pos_hint: {'x': 0, 'y': 0.95 / 15 * 9}
+            text: root.d_text()[5][0]
+            background_color: 255, 255, 255, 1
+            color: 0, 0, 0, 1
+            on_press: root.clear2('t16')
+        Button:
+            id: t17
+            size_hint: 0.1, 0.95 / 15
+            pos_hint: {'x': 0, 'y': 0.95 / 15 * 8}
+            text: root.d_text()[6][0]
+            background_color: 255, 255, 255, 1
+            color: 0, 0, 0, 1
+            on_press: root.clear2('t17')
+        Button:
+            id: t18
+            size_hint: 0.1, 0.95 / 15
+            pos_hint: {'x': 0, 'y': 0.95 / 15 * 7}
+            text: root.d_text()[7][0]
+            background_color: 255, 255, 255, 1
+            color: 0, 0, 0, 1
+            on_press: root.clear2('t18')
+        Button:
+            id: t19
+            size_hint: 0.1, 0.95 / 15
+            pos_hint: {'x': 0, 'y': 0.95 / 15 * 6}
+            text: root.d_text()[8][0]
+            background_color: 255, 255, 255, 1
+            color: 0, 0, 0, 1
+            on_press: root.clear2('t19')
+        Button:
+            id: t110
+            size_hint: 0.1, 0.95 / 15
+            pos_hint: {'x': 0, 'y': 0.95 / 15 * 5}
+            text: root.d_text()[9][0]
+            background_color: 255, 255, 255, 1
+            color: 0, 0, 0, 1
+            on_press: root.clear2('t110')
+        Button:
+            id: t111
+            size_hint: 0.1, 0.95 / 15
+            pos_hint: {'x': 0, 'y': 0.95 / 15 * 4}
+            text: root.d_text()[10][0]
+            background_color: 255, 255, 255, 1
+            color: 0, 0, 0, 1
+            on_press: root.clear2('t111')
+        Button:
+            id: t112
+            size_hint: 0.1, 0.95 / 15
+            pos_hint: {'x': 0, 'y': 0.95 / 15 * 3}
+            text: root.d_text()[11][0]
+            background_color: 255, 255, 255, 1
+            color: 0, 0, 0, 1
+            on_press: root.clear2('t112')
+        Button:
+            id: t113
+            size_hint: 0.1, 0.95 / 15
+            pos_hint: {'x': 0, 'y': 0.95 / 15 * 2}
+            text: root.d_text()[12][0]
+            background_color: 255, 255, 255, 1
+            color: 0, 0, 0, 1
+            on_press: root.clear2('t113')
+        Button:
+            id: t114
+            size_hint: 0.1, 0.95 / 15
+            pos_hint: {'x': 0, 'y': 0.95 / 15 * 1}
+            text: root.d_text()[13][0]
+            background_color: 255, 255, 255, 1
+            color: 0, 0, 0, 1
+            on_press: root.clear2('t114')
+
+
+
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            id: new_rand
+            text: 'Добавить точку'
+            size_hint: 0.45 - 0.002 - 8 / root.ww(), 0.95 / 15 - 0.002 - 8 / root.hh()
+            pos_hint: {'x': 0.55 + 0.0025 + 4 / root.ww(), 'y': 0.95 * 14 / 15 + 0.0015 + 4 / root.hh()}
+            on_press: root.new_rand()
+            background_normal: ''
+            background_color: 224 / 255, 242 / 255, 241 / 255, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 4
+                    rectangle: self.x, self.y, self.width, self.height
+
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            id: middle
+            text: 'Взять середину'
+            size_hint: 0.45 - 0.002 - 8 / root.ww(), 0.95 / 15 - 0.002 - 8 / root.hh()
+            pos_hint: {'x': 0.55 + 0.0025 + 4 / root.ww(), 'y': 0.95 * 13 / 15 + 0.0015 + 4 / root.hh()}
+            on_press: root.middle()
+            background_normal: ''
+            background_color: 224 / 255, 242 / 255, 241 / 255, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 4
+                    rectangle: self.x, self.y, self.width, self.height
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            id: new_line
+            text: 'Добавить отрезок'
+            size_hint: 0.45 - 0.002 - 8 / root.ww(), 0.95 / 15 - 0.002 - 8 / root.hh()
+            pos_hint: {'x': 0.55 + 0.0025 + 4 / root.ww(), 'y': 0.95 * 12 / 15 + 0.0015 + 4 / root.hh()}
+            on_press: root.new_line()
+            background_normal: ''
+            background_color: 224 / 255, 242 / 255, 241 / 255, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 4
+                    rectangle: self.x, self.y, self.width, self.height
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            id: peres_line
+            text: 'Пересечь прямые'
+            size_hint: 0.45 - 0.002 - 8 / root.ww(), 0.95 / 15 - 0.002 - 8 / root.hh()
+            pos_hint: {'x': 0.55 + 0.0025 + 4 / root.ww(), 'y': 0.95 * 11 / 15 + 0.0015 + 4 / root.hh()}
+            on_press: root.peres_line()
+            background_normal: ''
+            background_color: 224 / 255, 242 / 255, 241 / 255, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 4
+                    rectangle: self.x, self.y, self.width, self.height
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            id: new_circle
+            text: 'Добавить окружность'
+            size_hint: 0.45 - 0.002 - 8 / root.ww(), 0.95 / 15 - 0.002 - 8 / root.hh()
+            pos_hint: {'x': 0.55 + 0.0025 + 4 / root.ww(), 'y': 0.95 * 10 / 15 + 0.0015 + 4 / root.hh()}
+            on_press: root.new_circle()
+            background_normal: ''
+            background_color: 224 / 255, 242 / 255, 241 / 255, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 4
+                    rectangle: self.x, self.y, self.width, self.height
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            id: peres_circle_line
+            text: 'Пересечь окружность\n           и прямую'
+            size_hint: 0.45 - 0.002 - 8 / root.ww(), 0.95 / 15 - 0.002 - 8 / root.hh()
+            pos_hint: {'x': 0.55 + 0.0025 + 4 / root.ww(), 'y': 0.95 * 9 / 15 + 0.0015 + 4 / root.hh()}
+            on_press: root.peres_circle_line()
+            background_normal: ''
+            background_color: 224 / 255, 242 / 255, 241 / 255, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 4
+                    rectangle: self.x, self.y, self.width, self.height
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            id: peres_circles
+            text: 'Пересечь 2\nокружности'
+            size_hint: 0.45 - 0.002 - 8 / root.ww(), 0.95 / 15 - 0.002 - 8 / root.hh()
+            pos_hint: {'x': 0.55 + 0.0025 + 4 / root.ww(), 'y': 0.95 * 8 / 15 + 0.0015 + 4 / root.hh()}
+            on_press: root.peres_circles()
+            background_normal: ''
+            background_color: 224 / 255, 242 / 255, 241 / 255, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 4
+                    rectangle: self.x, self.y, self.width, self.height
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            id: peres_circles
+            text: 'Биссектриса'
+            size_hint: 0.45 - 0.002 - 8 / root.ww(), 0.95 / 15 - 0.002 - 8 / root.hh()
+            pos_hint: {'x': 0.55 + 0.0025 + 4 / root.ww(), 'y': 0.95 * 7 / 15 + 0.0015 + 4 / root.hh()}
+            on_press: root.bis()
+            background_normal: ''
+            background_color: 224 / 255, 242 / 255, 241 / 255, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 4
+                    rectangle: self.x, self.y, self.width, self.height
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            id: new_par
+            text: 'Параллельная прямая'
+            size_hint: 0.45 - 0.002 - 8 / root.ww(), 0.95 / 15 - 0.002 - 8 / root.hh()
+            pos_hint: {'x': 0.55 + 0.0025 + 4 / root.ww(), 'y': 0.95 * 6 / 15 + 0.0015 + 4 / root.hh()}
+            on_press: root.new_par()
+            background_normal: ''
+            background_color: 224 / 255, 242 / 255, 241 / 255, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 4
+                    rectangle: self.x, self.y, self.width, self.height
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            id: new_par
+            text: 'Перпендикулярная\n          прямая'
+            size_hint: 0.45 - 0.002 - 8 / root.ww(), 0.95 / 15 - 0.002 - 8 / root.hh()
+            pos_hint: {'x': 0.55 + 0.0025 + 4 / root.ww(), 'y': 0.95 * 5 / 15 + 0.0015 + 4 / root.hh()}
+            on_press: root.perpend()
+            background_normal: ''
+            background_color: 224 / 255, 242 / 255, 241 / 255, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 4
+                    rectangle: self.x, self.y, self.width, self.height
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            id: new_par
+            text: 'Касательная'
+            size_hint: 0.45 - 0.002 - 8 / root.ww(), 0.95 / 15 - 0.002 - 8 / root.hh()
+            pos_hint: {'x': 0.55 + 0.0025 + 4 / root.ww(), 'y': 0.95 * 4 / 15 + 0.0015 + 4 / root.hh()}
+            on_press: root.cas()
+            background_normal: ''
+            background_color: 224 / 255, 242 / 255, 241 / 255, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 4
+                    rectangle: self.x, self.y, self.width, self.height
+
+
+        Button:
+            id: button_left
+            size_hint: 0.2, 0.95 / 15 - 0.002
+            pos_hint: {'x': 0, 'y': 0.002}
+            on_press: root.right0()
+            canvas:
+                Rectangle:
+                    source: 'left.png'
+                    pos: self.pos
+                    size: self.size
+
+        Button:
+            id: button_right
+            size_hint: 0.2, 0.95 / 15 - 0.002
+            pos_hint: {'x': 0.55 - 0.2, 'y': 0.002}
+            on_press: root.left0()
+            canvas:
+                Rectangle:
+                    source: 'right.png'
+                    pos: self.pos
+                    size: self.size
+
+
+
+
+
+        Button:
+            id: t41
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 14 + 0.002}
+            on_press: root.all('t41')
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t42
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 13 + 0.002}
+            on_press: root.all('t42')
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t43
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 12 + 0.002}
+            on_press: root.all('t43')
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t44
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 11 + 0.002}
+            on_press: root.all('t44')
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t45
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 10 + 0.002}
+            on_press: root.all('t45')
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t46
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 9 + 0.002}
+            on_press: root.all('t46')
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t47
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 8 + 0.002}
+            on_press: root.all('t47')
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t48
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 7 + 0.002}
+            on_press: root.all('t48')
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t49
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 6 + 0.002}
+            on_press: root.all('t49')
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t410
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 5 + 0.002}
+            on_press: root.all('t410')
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t411
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 4 + 0.002}
+            on_press: root.all('t411')
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t412
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 3 + 0.002}
+            on_press: root.all('t412')
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t413
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 2 + 0.002}
+            on_press: root.all('t413')
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t414
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 1 + 0.002}
+            on_press: root.all('t414')
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t51
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 14 + 0.002 + 0.95 / 30}
+            on_press: root.all('t51')
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t52
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 13 + 0.002 + 0.95 / 30}
+            on_press: root.all('t52')
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t53
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 12 + 0.002 + 0.95 / 30}
+            on_press: root.all('t53')
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t54
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 11 + 0.002 + 0.95 / 30}
+            on_press: root.all('t54')
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t55
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 10 + 0.002 + 0.95 / 30}
+            on_press: root.all('t55')
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t56
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 9 + 0.002 + 0.95 / 30}
+            on_press: root.all('t56')
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t57
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 8 + 0.002 + 0.95 / 30}
+            on_press: root.all('t57')
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t58
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 7 + 0.002 + 0.95 / 30}
+            on_press: root.all('t58')
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t59
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 6 + 0.002 + 0.95 / 30}
+            on_press: root.all('t59')
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t510
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 5 + 0.002 + 0.95 / 30}
+            on_press: root.all('t510')
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t511
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 4 + 0.002 + 0.95 / 30}
+            on_press: root.all('t511')
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t512
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 3 + 0.002 + 0.95 / 30}
+            on_press: root.all('t512')
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t513
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 2 + 0.002 + 0.95 / 30}
+            on_press: root.all('t513')
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t514
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 1 + 0.002 + 0.95 / 30}
+            on_press: root.all('t514')
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: t441
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 14 + 0.002}
+            color: 0, 0, 0, 1
+        Label:
+            id: t442
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 13 + 0.002}
+            color: 0, 0, 0, 1
+        Label:
+            id: t443
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 12 + 0.002}
+            color: 0, 0, 0, 1
+        Label:
+            id: t444
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 11 + 0.002}
+            color: 0, 0, 0, 1
+        Label:
+            id: t445
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 10 + 0.002}
+            color: 0, 0, 0, 1
+        Label:
+            id: t446
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 9 + 0.002}
+            color: 0, 0, 0, 1
+        Label:
+            id: t447
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 8 + 0.002}
+            color: 0, 0, 0, 1
+        Label:
+            id: t448
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 7 + 0.002}
+            color: 0, 0, 0, 1
+        Label:
+            id: t449
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 6 + 0.002}
+            color: 0, 0, 0, 1
+        Label:
+            id: t4410
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 5 + 0.002}
+            color: 0, 0, 0, 1
+        Label:
+            id: t4411
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 4 + 0.002}
+            color: 0, 0, 0, 1
+        Label:
+            id: t4412
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 3 + 0.002}
+            color: 0, 0, 0, 1
+        Label:
+            id: t4413
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 2 + 0.002}
+            color: 0, 0, 0, 1
+        Label:
+            id: t4414
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 1 + 0.002}
+            color: 0, 0, 0, 1
+        Label:
+            id: t551
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 14 + 0.002 + 0.95 / 30}
+            color: 0, 0, 0, 1
+        Label:
+            id: t552
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 13 + 0.002 + 0.95 / 30}
+            color: 0, 0, 0, 1
+        Label:
+            id: t553
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 12 + 0.002 + 0.95 / 30}
+            color: 0, 0, 0, 1
+        Label:
+            id: t554
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 11 + 0.002 + 0.95 / 30}
+            color: 0, 0, 0, 1
+        Label:
+            id: t555
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 10 + 0.002 + 0.95 / 30}
+            color: 0, 0, 0, 1
+        Label:
+            id: t556
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 9 + 0.002 + 0.95 / 30}
+            color: 0, 0, 0, 1
+        Label:
+            id: t557
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 8 + 0.002 + 0.95 / 30}
+            color: 0, 0, 0, 1
+        Label:
+            id: t558
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 7 + 0.002 + 0.95 / 30}
+            color: 0, 0, 0, 1
+        Label:
+            id: t559
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 6 + 0.002 + 0.95 / 30}
+            color: 0, 0, 0, 1
+        Label:
+            id: t5510
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 5 + 0.002 + 0.95 / 30}
+            color: 0, 0, 0, 1
+        Label:
+            id: t5511
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 4 + 0.002 + 0.95 / 30}
+            color: 0, 0, 0, 1
+        Label:
+            id: t5512
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 3 + 0.002 + 0.95 / 30}
+            color: 0, 0, 0, 1
+        Label:
+            id: t5513
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 2 + 0.002 + 0.95 / 30}
+            color: 0, 0, 0, 1
+        Label:
+            id: t5514
+            size_hint: 0.45 - 0.0015, 0.95 / 15 / 2 - 0.002
+            pos_hint: {'x': 0.1 + 0.002, 'y': 0.95 / 15 * 1 + 0.002 + 0.95 / 30}
+            color: 0, 0, 0, 1
+
+
+        Button:
+            id: button1
+            size_hint: 0.1, 0.05
+            pos_hint: {'x': 0, 'y': 0.95}
+            on_press: root.ggg()
+            canvas:
+                Rectangle:
+                    source: 'back.png'
+                    pos: self.pos
+                    size: self.size
+
+
+        Label:
+            id: t21
+            size_hint: 0.45, 0.95 / 15 / 2
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 14 + 0.95 / 30 + 0.005}
+            text: root.d_text()[0][1]
+            color: 0, 0, 0, 1
+        Label:
+            id: t22
+            size_hint: 0.45, 0.95 / 15 / 2
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 13 + 0.95 / 30 + 0.005}
+            text: root.d_text()[1][1]
+            color: 0, 0, 0, 1
+        Label:
+            id: t23
+            size_hint: 0.45, 0.95 / 15 / 2
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 12 + 0.95 / 30 + 0.005}
+            text: root.d_text()[2][1]
+            color: 0, 0, 0, 1
+        Label:
+            id: t24
+            size_hint: 0.45, 0.95 / 15 / 2
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 11 + 0.95 / 30 + 0.005}
+            text: root.d_text()[3][1]
+            color: 0, 0, 0, 1
+        Label:
+            id: t25
+            size_hint: 0.45, 0.95 / 15 / 2
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 10 + 0.95 / 30 + 0.005}
+            text: root.d_text()[4][1]
+            color: 0, 0, 0, 1
+        Label:
+            id: t26
+            size_hint: 0.45, 0.95 / 15 / 2
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 9 + 0.95 / 30 + 0.005}
+            text: root.d_text()[5][1]
+            color: 0, 0, 0, 1
+        Label:
+            id: t27
+            size_hint: 0.45, 0.95 / 15 / 2
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 8 + 0.95 / 30 + 0.005}
+            text: root.d_text()[6][1]
+            color: 0, 0, 0, 1
+        Label:
+            id: t28
+            size_hint: 0.45, 0.95 / 15 / 2
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 7 + 0.95 / 30 + 0.005}
+            text: root.d_text()[7][1]
+            color: 0, 0, 0, 1
+        Label:
+            id: t29
+            size_hint: 0.45, 0.95 / 15 / 2
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 6 + 0.95 / 30 + 0.005}
+            text: root.d_text()[8][1]
+            color: 0, 0, 0, 1
+        Label:
+            id: t210
+            size_hint: 0.45, 0.95 / 15 / 2
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 5 + 0.95 / 30 + 0.005}
+            text: root.d_text()[9][1]
+            color: 0, 0, 0, 1
+        Label:
+            id: t211
+            size_hint: 0.45, 0.95 / 15 / 2
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 4 + 0.95 / 30 + 0.005}
+            text: root.d_text()[10][1]
+            color: 0, 0, 0, 1
+        Label:
+            id: t212
+            size_hint: 0.45, 0.95 / 15 / 2
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 3 + 0.95 / 30 + 0.005}
+            text: root.d_text()[11][1]
+            color: 0, 0, 0, 1
+        Label:
+            id: t213
+            size_hint: 0.45, 0.95 / 15 / 2
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 2 + 0.95 / 30 + 0.005}
+            text: root.d_text()[12][1]
+            color: 0, 0, 0, 1
+        Label:
+            id: t214
+            size_hint: 0.45, 0.95 / 15 / 2
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 1 + 0.95 / 30 + 0.005}
+            text: root.d_text()[13][1]
+            color: 0, 0, 0, 1
+
+        Label:
+            id: t31
+            size_hint: 0.45, 0.95 / 15 / 2
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 14 + 0.005}
+            text: root.d_text()[0][2]
+            color: 0, 0, 0, 1
+        Label:
+            id: t32
+            size_hint: 0.45, 0.95 / 15 / 2
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 13 + 0.005}
+            text: root.d_text()[1][2]
+            color: 0, 0, 0, 1
+        Label:
+            id: t33
+            size_hint: 0.45, 0.95 / 15 / 2
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 12 + 0.005}
+            text: root.d_text()[2][2]
+            color: 0, 0, 0, 1
+        Label:
+            id: t34
+            size_hint: 0.45, 0.95 / 15 / 2
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 11 + 0.005}
+            text: root.d_text()[3][2]
+            color: 0, 0, 0, 1
+        Label:
+            id: t35
+            size_hint: 0.45, 0.95 / 15 / 2
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 10 + 0.005}
+            text: root.d_text()[4][2]
+            color: 0, 0, 0, 1
+        Label:
+            id: t36
+            size_hint: 0.45, 0.95 / 15 / 2
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 9 + 0.005}
+            text: root.d_text()[5][2]
+            color: 0, 0, 0, 1
+        Label:
+            id: t37
+            size_hint: 0.45, 0.95 / 15 / 2
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 8 + 0.005}
+            text: root.d_text()[6][2]
+            color: 0, 0, 0, 1
+        Label:
+            id: t38
+            size_hint: 0.45, 0.95 / 15 / 2
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 7 + 0.005}
+            text: root.d_text()[7][2]
+            color: 0, 0, 0, 1
+        Label:
+            id: t39
+            size_hint: 0.45, 0.95 / 15 / 2
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 6 + 0.005}
+            text: root.d_text()[8][2]
+            color: 0, 0, 0, 1
+        Label:
+            id: t310
+            size_hint: 0.45, 0.95 / 15 / 2
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 5 + 0.005}
+            text: root.d_text()[9][2]
+            color: 0, 0, 0, 1
+        Label:
+            id: t311
+            size_hint: 0.45, 0.95 / 15 / 2
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 4 + 0.005}
+            text: root.d_text()[10][2]
+            color: 0, 0, 0, 1
+        Label:
+            id: t312
+            size_hint: 0.45, 0.95 / 15 / 2
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 3 + 0.005}
+            text: root.d_text()[11][2]
+            color: 0, 0, 0, 1
+        Label:
+            id: t313
+            size_hint: 0.45, 0.95 / 15 / 2
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 2 + 0.005}
+            text: root.d_text()[12][2]
+            color: 0, 0, 0, 1
+        Label:
+            id: t314
+            size_hint: 0.45, 0.95 / 15 / 2
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 1 + 0.005}
+            text: root.d_text()[13][2]
+            color: 0, 0, 0, 1
+
+<all>:
+    Button:
+        id: text
+        size_hint: 1, 1
+        pos_hint: {'x': 0, 'y': 0}
+        text: root.all_text()
+        color: 0, 0, 0, 1
+        background_normal: ''
+        background_down: ''
+    Button:
+        id: button1
+        size_hint: 0.1, 0.05
+        pos_hint: {'x': 0, 'y': 0.95}
+        on_press: root.ggg()
+        canvas:
+            Rectangle:
+                source: 'back.png'
+                pos: self.pos
+                size: self.size
+    Button:
+        id: copy
+        pos_hint: {'x': 0.75 - 2 / root.ww(), 'y': 0.95 - 2 / root.hh()}
+        size_hint: 0.25, 0.05
+        on_press: root.copy_text()
+        canvas:
+            Rectangle:
+                source: 'copy.jpg'
+                pos: self.pos
+                size: self.size
+
+
+<c1>:
+    FloatLayout:
+        id: pred
+        Label:
+            id: label0
+            size_hint: 1, 1
+            pos_hint: {'x': 0, 'y': 0}
+            canvas.before:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+
+        Label:
+            font_name: 'Raleway-Medium.ttf'
+            id: label1
+            text: 'Объекты'
+            size_hint: 0.45 - 10 / root.ww(), 0.05 - 10 / root.hh()
+            pos_hint: {'x': 0.1 + 5 / root.ww(), 'y': 0.95 + 5 / root.hh()}
+            canvas.before:
+                Color:
+                    rgba: 0, 0.38, 0.39, 1
+                Line:
+                    width: 5
+                    rectangle: self.x, self.y, self.width, self.height
+
+                Color:
+                    rgba: 0, 0.48, 0.5, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+
+        Label:
+            font_name: 'Raleway-Medium.ttf'
+            id: label2
+            text: 'Добавить объекты'
+            size_hint: 0.45 - 10 / root.ww(), 0.05 - 10 / root.hh()
+            pos_hint: {'x': 0.55 + 5 / root.ww(), 'y': 0.95 + 5 / root.hh()}
+            canvas.before:
+                Color:
+                    rgba: 0, 0.38, 0.39, 1
+                Line:
+                    width: 5
+                    rectangle: self.x, self.y, self.width, self.height
+
+                Color:
+                    rgba: 0, 0.48, 0.5, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+
+        Button:
+            id: button1
+            size_hint: 0.1, 0.05
+            pos_hint: {'x': 0, 'y': 0.95}
+            on_press: root.ggg()
+            canvas:
+                Rectangle:
+                    source: 'back.png'
+                    pos: self.pos
+                    size: self.size
+
+        Button:
+            id: left
+            size_hint: 0.2, 0.95 / 15 - 0.003
+            pos_hint: {'x': 0, 'y': 0}
+            on_press: root.left0()
+            canvas:
+                Rectangle:
+                    source: 'left.png'
+                    pos: self.pos
+                    size: self.size
+
+        Button:
+            id: right
+            size_hint: 0.2, 0.95 / 15 - 0.003
+            pos_hint: {'x': 0.55 - 0.2 - 0.002, 'y': 0}
+            on_press: root.right0()
+            canvas:
+                Rectangle:
+                    source: 'right.png'
+                    pos: self.pos
+                    size: self.size
+
+
+        Label:
+            id: gr11
+            size_hint: 1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 - 0.002}
+            canvas:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr12
+            size_hint: 1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 * 14 / 15 - 0.002}
+            canvas:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr13
+            size_hint: 1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 * 13 / 15 - 0.002}
+            canvas:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr14
+            size_hint: 1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 * 12 / 15 - 0.002}
+            canvas:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr15
+            size_hint: 1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 * 11 / 15 - 0.002}
+            canvas:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr16
+            size_hint: 1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 * 10 / 15 - 0.002}
+            canvas:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr17
+            size_hint: 1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 * 9 / 15 - 0.002}
+            canvas:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr18
+            size_hint: 1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 * 8 / 15 - 0.002}
+            canvas:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr19
+            size_hint: 1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 * 7 / 15 - 0.002}
+            canvas:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr110
+            size_hint: 1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 * 6 / 15 - 0.002}
+            canvas:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr111
+            size_hint: 1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 * 5 / 15 - 0.002}
+            canvas:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr112
+            size_hint: 1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 * 4 / 15 - 0.002}
+            canvas:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr113
+            size_hint: 1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 * 3 / 15 - 0.002}
+            canvas:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr114
+            size_hint: 1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 * 2 / 15 - 0.002}
+            canvas:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr115
+            size_hint: 1, 0.002
+            pos_hint: {'x': 0, 'y': 0.95 * 1 / 15 - 0.002}
+            canvas:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Label:
+            id: gr21
+            size_hint: 0.002, 0.95 * 14 / 15 + 0.05
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15}
+            canvas:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+
+        Label:
+            id: gr22
+            size_hint: 0.002, 1
+            pos_hint: {'x': 0.55, 'y': 0}
+            canvas:
+                Color:
+                    rgba: 0, 0, 0, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+
+
+        Button:
+            id: t31
+            size_hint: 0.45 - 0.004, 0.95 / 15 - 0.002
+            pos_hint: {'x': 0.1 + 0.003, 'y': 0.95 / 15 * 14}
+            color: 0, 0, 0, 1
+            on_press: root.all(1)
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t32
+            size_hint: 0.45 - 0.004, 0.95 / 15 - 0.002
+            pos_hint: {'x': 0.1 + 0.003, 'y': 0.95 / 15 * 13}
+            color: 0, 0, 0, 1
+            on_press: root.all(2)
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t33
+            size_hint: 0.45 - 0.004, 0.95 / 15 - 0.002
+            pos_hint: {'x': 0.1 + 0.003, 'y': 0.95 / 15 * 12}
+            color: 0, 0, 0, 1
+            on_press: root.all(3)
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t34
+            size_hint: 0.45 - 0.004, 0.95 / 15 - 0.002
+            pos_hint: {'x': 0.1 + 0.003, 'y': 0.95 / 15 * 11}
+            color: 0, 0, 0, 1
+            on_press: root.all(4)
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t35
+            size_hint: 0.45 - 0.004, 0.95 / 15 - 0.002
+            pos_hint: {'x': 0.1 + 0.003, 'y': 0.95 / 15 * 10}
+            color: 0, 0, 0, 1
+            on_press: root.all(5)
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t36
+            size_hint: 0.45 - 0.004, 0.95 / 15 - 0.002
+            pos_hint: {'x': 0.1 + 0.003, 'y': 0.95 / 15 * 9}
+            color: 0, 0, 0, 1
+            on_press: root.all(6)
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t37
+            size_hint: 0.45 - 0.004, 0.95 / 15 - 0.002
+            pos_hint: {'x': 0.1 + 0.003, 'y': 0.95 / 15 * 8}
+            color: 0, 0, 0, 1
+            on_press: root.all(7)
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t38
+            size_hint: 0.45 - 0.004, 0.95 / 15 - 0.002
+            pos_hint: {'x': 0.1 + 0.003, 'y': 0.95 / 15 * 7}
+            color: 0, 0, 0, 1
+            on_press: root.all(8)
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t39
+            size_hint: 0.45 - 0.004, 0.95 / 15 - 0.002
+            pos_hint: {'x': 0.1 + 0.003, 'y': 0.95 / 15 * 6}
+            color: 0, 0, 0, 1
+            on_press: root.all(9)
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t310
+            size_hint: 0.45 - 0.004, 0.95 / 15 - 0.002
+            pos_hint: {'x': 0.1 + 0.003, 'y': 0.95 / 15 * 5}
+            color: 0, 0, 0, 1
+            on_press: root.all(10)
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t311
+            size_hint: 0.45 - 0.004, 0.95 / 15 - 0.002
+            pos_hint: {'x': 0.1 + 0.003, 'y': 0.95 / 15 * 4}
+            color: 0, 0, 0, 1
+            on_press: root.all(11)
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t312
+            size_hint: 0.45 - 0.004, 0.95 / 15 - 0.002
+            pos_hint: {'x': 0.1 + 0.003, 'y': 0.95 / 15 * 3}
+            color: 0, 0, 0, 1
+            on_press: root.all(12)
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t313
+            size_hint: 0.45 - 0.004, 0.95 / 15 - 0.002
+            pos_hint: {'x': 0.1 + 0.003, 'y': 0.95 / 15 * 2}
+            color: 0, 0, 0, 1
+            on_press: root.all(13)
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Button:
+            id: t314
+            size_hint: 0.45 - 0.004, 0.95 / 15 - 0.002
+            pos_hint: {'x': 0.1 + 0.003, 'y': 0.95 / 15 * 1}
+            color: 0, 0, 0, 1
+            on_press: root.all(14)
+            canvas.after:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+
+
+        Button:
+            id: clear
+            size_hint: (0.45 - 8 / root.ww() - 0.002) / 2, 0.95 / 15 - 8 / root.hh()
+            pos_hint: {'x': 0.55 + 4 / root.ww() + 0.002 + (0.45 - 8 / root.ww() - 0.002) / 2, 'y': 4 / root.hh()}
+            text: 'Частично очистить'
+            on_press: root.partially_clear()
+            background_normal: ''
+            background_color: 0.7, 0.87, 0.86, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 4
+                    rectangle: self.x, self.y, self.width, self.height
+
+
+        Button:
+            id: t11
+            size_hint: 0.1, 0.95 / 15
+            pos_hint: {'x': 0, 'y': 0.95 / 15 * 14}
+            text: root.c_text()[0][0]
+            background_color: 255, 255, 255, 1
+            color: 0, 0, 0, 1
+            on_press: root.clear2('t11')
+        Button:
+            id: t12
+            size_hint: 0.1, 0.95 / 15
+            pos_hint: {'x': 0, 'y': 0.95 / 15 * 13}
+            text: root.c_text()[1][0]
+            background_color: 255, 255, 255, 1
+            color: 0, 0, 0, 1
+            on_press: root.clear2('t12')
+        Button:
+            id: t13
+            size_hint: 0.1, 0.95 / 15
+            pos_hint: {'x': 0, 'y': 0.95 / 15 * 12}
+            text: root.c_text()[2][0]
+            background_color: 255, 255, 255, 1
+            color: 0, 0, 0, 1
+            on_press: root.clear2('t13')
+        Button:
+            id: t14
+            size_hint: 0.1, 0.95 / 15
+            pos_hint: {'x': 0, 'y': 0.95 / 15 * 11}
+            text: root.c_text()[3][0]
+            background_color: 255, 255, 255, 1
+            color: 0, 0, 0, 1
+            on_press: root.clear2('t14')
+        Button:
+            id: t15
+            size_hint: 0.1, 0.95 / 15
+            pos_hint: {'x': 0, 'y': 0.95 / 15 * 10}
+            text: root.c_text()[4][0]
+            background_color: 255, 255, 255, 1
+            color: 0, 0, 0, 1
+            on_press: root.clear2('t15')
+        Button:
+            id: t16
+            size_hint: 0.1, 0.95 / 15
+            pos_hint: {'x': 0, 'y': 0.95 / 15 * 9}
+            text: root.c_text()[5][0]
+            background_color: 255, 255, 255, 1
+            color: 0, 0, 0, 1
+            on_press: root.clear2('t16')
+        Button:
+            id: t17
+            size_hint: 0.1, 0.95 / 15
+            pos_hint: {'x': 0, 'y': 0.95 / 15 * 8}
+            text: root.c_text()[6][0]
+            background_color: 255, 255, 255, 1
+            color: 0, 0, 0, 1
+            on_press: root.clear2('t17')
+        Button:
+            id: t18
+            size_hint: 0.1, 0.95 / 15
+            pos_hint: {'x': 0, 'y': 0.95 / 15 * 7}
+            text: root.c_text()[7][0]
+            background_color: 255, 255, 255, 1
+            color: 0, 0, 0, 1
+            on_press: root.clear2('t18')
+        Button:
+            id: t19
+            size_hint: 0.1, 0.95 / 15
+            pos_hint: {'x': 0, 'y': 0.95 / 15 * 6}
+            text: root.c_text()[8][0]
+            background_color: 255, 255, 255, 1
+            color: 0, 0, 0, 1
+            on_press: root.clear2('t19')
+        Button:
+            id: t110
+            size_hint: 0.1, 0.95 / 15
+            pos_hint: {'x': 0, 'y': 0.95 / 15 * 5}
+            text: root.c_text()[9][0]
+            background_color: 255, 255, 255, 1
+            color: 0, 0, 0, 1
+            on_press: root.clear2('t110')
+        Button:
+            id: t111
+            size_hint: 0.1, 0.95 / 15
+            pos_hint: {'x': 0, 'y': 0.95 / 15 * 4}
+            text: root.c_text()[10][0]
+            background_color: 255, 255, 255, 1
+            color: 0, 0, 0, 1
+            on_press: root.clear2('t111')
+        Button:
+            id: t112
+            size_hint: 0.1, 0.95 / 15
+            pos_hint: {'x': 0, 'y': 0.95 / 15 * 3}
+            text: root.c_text()[11][0]
+            background_color: 255, 255, 255, 1
+            color: 0, 0, 0, 1
+            on_press: root.clear2('t112')
+        Button:
+            id: t113
+            size_hint: 0.1, 0.95 / 15
+            pos_hint: {'x': 0, 'y': 0.95 / 15 * 2}
+            text: root.c_text()[12][0]
+            background_color: 255, 255, 255, 1
+            color: 0, 0, 0, 1
+            on_press: root.clear2('t113')
+        Button:
+            id: t114
+            size_hint: 0.1, 0.95 / 15
+            pos_hint: {'x': 0, 'y': 0.95 / 15 * 1}
+            text: root.c_text()[13][0]
+            background_color: 255, 255, 255, 1
+            color: 0, 0, 0, 1
+            on_press: root.clear2('t114')
+
+
+        Label:
+            id: t21
+            size_hint: 0.45, 0.95 / 15
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 14}
+            color: 0, 0, 0, 1
+            text: root.c_text()[0][1]
+        Label:
+            id: t22
+            size_hint: 0.45, 0.95 / 15
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 13}
+            color: 0, 0, 0, 1
+            text: root.c_text()[1][1]
+        Label:
+            id: t23
+            size_hint: 0.45, 0.95 / 15
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 12}
+            color: 0, 0, 0, 1
+            text: root.c_text()[2][1]
+        Label:
+            id: t24
+            size_hint: 0.45, 0.95 / 15
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 11}
+            color: 0, 0, 0, 1
+            text: root.c_text()[3][1]
+        Label:
+            id: t25
+            size_hint: 0.45, 0.95 / 15
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 10}
+            color: 0, 0, 0, 1
+            text: root.c_text()[4][1]
+        Label:
+            id: t26
+            size_hint: 0.45, 0.95 / 15
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 9}
+            color: 0, 0, 0, 1
+            text: root.c_text()[5][1]
+        Label:
+            id: t27
+            size_hint: 0.45, 0.95 / 15
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 8}
+            color: 0, 0, 0, 1
+            text: root.c_text()[6][1]
+        Label:
+            id: t28
+            size_hint: 0.45, 0.95 / 15
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 7}
+            color: 0, 0, 0, 1
+            text: root.c_text()[7][1]
+        Label:
+            id: t29
+            size_hint: 0.45, 0.95 / 15
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 6}
+            color: 0, 0, 0, 1
+            text: root.c_text()[8][1]
+        Label:
+            id: t210
+            size_hint: 0.45, 0.95 / 15
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 5}
+            color: 0, 0, 0, 1
+            text: root.c_text()[9][1]
+        Label:
+            id: t211
+            size_hint: 0.45, 0.95 / 15
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 4}
+            color: 0, 0, 0, 1
+            text: root.c_text()[10][1]
+        Label:
+            id: t212
+            size_hint: 0.45, 0.95 / 15
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 3}
+            color: 0, 0, 0, 1
+            text: root.c_text()[11][1]
+        Label:
+            id: t213
+            size_hint: 0.45, 0.95 / 15
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 2}
+            color: 0, 0, 0, 1
+            text: root.c_text()[12][1]
+        Label:
+            id: t214
+            size_hint: 0.45, 0.95 / 15
+            pos_hint: {'x': 0.1, 'y': 0.95 / 15 * 1}
+            color: 0, 0, 0, 1
+            text: root.c_text()[13][1]
+
+
+
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            id: clear
+            size_hint: (0.45 - 8 / root.ww() - 0.002) / 2, 0.95 / 15 - 8 / root.hh() - 0.002
+            pos_hint: {'x': 0.55 + 4 / root.ww() + 0.002, 'y': 4 / root.hh()}
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            text: 'Очистить'
+            on_press: root.c_clear()
+            background_normal: ''
+            background_color: 0.7, 0.87, 0.86, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 4
+                    rectangle: self.x, self.y, self.width, self.height
+
+
+
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            id: new_rand
+            text: 'Добавить точку'
+            size_hint: 0.45 - 0.002 - 8 / root.ww(), 0.95 / 15 - 0.002 - 8 / root.hh()
+            pos_hint: {'x': 0.55 + 0.0025 + 4 / root.ww(), 'y': 0.95 * 14 / 15 + 4 / root.hh()}
+            on_press: root.new_rand()
+            background_normal: ''
+            background_color: 224 / 255, 242 / 255, 241 / 255, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 4
+                    rectangle: self.x, self.y, self.width, self.height
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            id: new_rand
+            text: 'Взять середину'
+            size_hint: 0.45 - 0.002 - 8 / root.ww(), 0.95 / 15 - 0.002 - 8 / root.hh()
+            pos_hint: {'x': 0.55 + 0.0025 + 4 / root.ww(), 'y': 0.95 * 13 / 15 + 4 / root.hh()}
+            on_press: root.middle()
+            background_normal: ''
+            background_color: 224 / 255, 242 / 255, 241 / 255, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 4
+                    rectangle: self.x, self.y, self.width, self.height
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            id: new_rand
+            text: 'Добавить отрезок'
+            size_hint: 0.45 - 0.002 - 8 / root.ww(), 0.95 / 15 - 0.002 - 8 / root.hh()
+            pos_hint: {'x': 0.55 + 0.0025 + 4 / root.ww(), 'y': 0.95 * 12 / 15 + 4 / root.hh()}
+            on_press: root.new_line()
+            background_normal: ''
+            background_color: 224 / 255, 242 / 255, 241 / 255, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 4
+                    rectangle: self.x, self.y, self.width, self.height
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            id: new_rand
+            text: 'Пересечь прямые'
+            size_hint: 0.45 - 0.002 - 8 / root.ww(), 0.95 / 15 - 0.002 - 8 / root.hh()
+            pos_hint: {'x': 0.55 + 0.0025 + 4 / root.ww(), 'y': 0.95 * 11 / 15 + 4 / root.hh()}
+            on_press: root.peres_lines()
+            background_normal: ''
+            background_color: 224 / 255, 242 / 255, 241 / 255, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 4
+                    rectangle: self.x, self.y, self.width, self.height
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            id: new_rand
+            text: 'Добавить окружность'
+            size_hint: 0.45 - 0.002 - 8 / root.ww(), 0.95 / 15 - 0.002 - 8 / root.hh()
+            pos_hint: {'x': 0.55 + 0.0025 + 4 / root.ww(), 'y': 0.95 * 10 / 15 + 4 / root.hh()}
+            on_press: root.new_circle()
+            background_normal: ''
+            background_color: 224 / 255, 242 / 255, 241 / 255, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 4
+                    rectangle: self.x, self.y, self.width, self.height
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            id: new_rand
+            text: 'Пересечь окружность\n           и прямую'
+            size_hint: 0.45 - 0.002 - 8 / root.ww(), 0.95 / 15 - 0.002 - 8 / root.hh()
+            pos_hint: {'x': 0.55 + 0.0025 + 4 / root.ww(), 'y': 0.95 * 9 / 15 + 4 / root.hh()}
+            on_press: root.peres_circle_line()
+            background_normal: ''
+            background_color: 224 / 255, 242 / 255, 241 / 255, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 4
+                    rectangle: self.x, self.y, self.width, self.height
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            id: new_rand
+            text: 'Пересечь 2\nокружности'
+            size_hint: 0.45 - 0.002 - 8 / root.ww(), 0.95 / 15 - 0.002 - 8 / root.hh()
+            pos_hint: {'x': 0.55 + 0.0025 + 4 / root.ww(), 'y': 0.95 * 8 / 15 + 4 / root.hh()}
+            on_press: root.peres_circles()
+            background_normal: ''
+            background_color: 224 / 255, 242 / 255, 241 / 255, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 4
+                    rectangle: self.x, self.y, self.width, self.height
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            id: new_rand
+            text: 'Биссектриса'
+            size_hint: 0.45 - 0.002 - 8 / root.ww(), 0.95 / 15 - 0.002 - 8 / root.hh()
+            pos_hint: {'x': 0.55 + 0.0025 + 4 / root.ww(), 'y': 0.95 * 7 / 15 + 4 / root.hh()}
+            on_press: root.bis()
+            background_normal: ''
+            background_color: 224 / 255, 242 / 255, 241 / 255, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 4
+                    rectangle: self.x, self.y, self.width, self.height
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            id: new_rand
+            text: 'Параллельная прямая'
+            size_hint: 0.45 - 0.002 - 8 / root.ww(), 0.95 / 15 - 0.002 - 8 / root.hh()
+            pos_hint: {'x': 0.55 + 0.0025 + 4 / root.ww(), 'y': 0.95 * 6 / 15 + 4 / root.hh()}
+            on_press: root.paral()
+            background_normal: ''
+            background_color: 224 / 255, 242 / 255, 241 / 255, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 4
+                    rectangle: self.x, self.y, self.width, self.height
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            id: new_rand
+            text: 'Перпендикулярная\n          прямая'
+            size_hint: 0.45 - 0.002 - 8 / root.ww(), 0.95 / 15 - 0.002 - 8 / root.hh()
+            pos_hint: {'x': 0.55 + 0.0025 + 4 / root.ww(), 'y': 0.95 * 5 / 15 + 4 / root.hh()}
+            on_press: root.perpend()
+            background_normal: ''
+            background_color: 224 / 255, 242 / 255, 241 / 255, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 4
+                    rectangle: self.x, self.y, self.width, self.height
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            id: new_rand
+            text: 'Касательная'
+            size_hint: 0.45 - 0.002 - 8 / root.ww(), 0.95 / 15 - 0.002 - 8 / root.hh()
+            pos_hint: {'x': 0.55 + 0.0025 + 4 / root.ww(), 'y': 0.95 * 4 / 15 + 4 / root.hh()}
+            on_press: root.cas()
+            background_normal: ''
+            background_color: 224 / 255, 242 / 255, 241 / 255, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 4
+                    rectangle: self.x, self.y, self.width, self.height
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            id: new_rand
+            text: '    Значение \nсопряжённого'
+            size_hint: 0.45 - 0.002 - 8 / root.ww(), 0.95 / 15 - 0.002 - 8 / root.hh()
+            pos_hint: {'x': 0.55 + 0.0025 + 4 / root.ww(), 'y': 0.95 * 3 / 15 + 4 / root.hh()}
+            on_press: root.sopr()
+            background_normal: ''
+            background_color: 224 / 255, 242 / 255, 241 / 255, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 4
+                    rectangle: self.x, self.y, self.width, self.height
+
+
+<start>:
+    FloatLayout:
+        id: pred
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            id: btn1
+            font_size: 80
+            text: 'Считать в декартах'
+            size_hint: 1 - 30 / root.ww(), 0.5 - 30 / root.hh()
+            pos_hint: {'x': 15 / root.ww(), 'y': 0.5 + 15 / root.hh()}
+            on_press: root.d()
+            background_normal: ''
+            background_color: 224 / 255, 242 / 255, 241 / 255, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 15
+                    rectangle: self.x, self.y, self.width, self.height
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            id: btn2
+            font_size: 80
+            text: 'Считать в комплах'
+            size_hint: 1 - 30 / root.ww(), 0.5 - 30 / root.hh()
+            pos_hint: {'x': 15 / root.ww(), 'y': 15 / root.ww()}
+            on_press: root.c()
+            background_normal: ''
+            background_color: 224 / 255, 242 / 255, 241 / 255, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 15
+                    rectangle: self.x, self.y, self.width, self.height
+        Button:
+            id: btn3
+            size_hint: 0.2, 0.1
+            pos_hint: {'x': 0.8 - 15 / root.ww(), 'y': 0.9 - 15 / root.hh()}
+            on_press: root.information()
+            canvas:
+                Rectangle:
+                    source: 'information.png'
+                    pos: self.pos
+                    size: self.size
+
+<start0>:
+    FloatLayout:
+        Label:
+            size_hint: 1, 1
+            pos_hint: {'x': 0, 'y': 0}
+            canvas:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+        Image:
+            source: 'nach.jpg'
+
+<information_t1>:
+    FloatLayout:
+        Label:
+            pos_hint: {'x': 0, 'y': 0}
+            size_hint: 1, 1
+            canvas.before:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+
+        ScrollView:
+            do_scroll_x: False
+            do_scroll_y: True
+            effect_cls: 'ScrollEffect'
+
+            Label:
+                font_name: 'Raleway-Medium.ttf'
+                id: t1
+                pos_hint: {'x': 0, 'y': 0.05}
+                size_hint: (1, None)
+                padding: 15, 20
+                height: self.texture_size[1]
+                text_size: self.width, None
+                halign: 'left'
+                valign: 'top'
+                color: 0, 0, 0, 1
+                text: root.text()
+
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            pos_hint: {'x': 0.1 + 6 / root.ww(), 'y': 0.95 + 6 / root.hh()}
+            size_hint: 0.45 - 12 / root.ww(), 0.05 - 12 / root.hh()
+            text: 'Обновления'
+            on_press: root.update(0)
+            background_normal: ''
+            background_color: 0.7, 0.87, 0.86, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 6
+                    rectangle: self.x, self.y, self.width, self.height
+
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            pos_hint: {'x': 0.55 + 6 / root.ww(), 'y': 0.95 + 6 / root.hh()}
+            size_hint: 0.45 - 12 / root.ww(), 0.05 - 12 / root.hh()
+            text: 'Документация'
+            on_press: root.update(1)
+            background_normal: ''
+            background_color: 224 / 255, 242 / 255, 241 / 255, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 6
+                    rectangle: self.x, self.y, self.width, self.height
+
+        Button:
+            id: exit
+            pos_hint: {'x': 0, 'y': 0.95}
+            size_hint: 0.1, 0.05
+            on_press: root.ggg()
+            canvas:
+                Rectangle:
+                    source: 'back.png'
+                    pos: self.pos
+                    size: self.size
+
+
+<information_t2>:
+    FloatLayout:
+        Label:
+            pos_hint: {'x': 0, 'y': 0}
+            size_hint: 1, 1
+            canvas.before:
+                Color:
+                    rgba: 1, 1, 1, 1
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+
+        ScrollView:
+            do_scroll_x: False
+            do_scroll_y: True
+            effect_cls: 'ScrollEffect'
+
+            Label:
+                font_name: 'Raleway-Medium.ttf'
+                id: t2
+                pos_hint: {'x': 0, 'y': 0.05}
+                size_hint: (1, None)
+                padding: 15, 20
+                height: self.texture_size[1]
+                text_size: self.width, None
+                halign: 'left'
+                valign: 'top'
+                color: 0, 0, 0, 1
+                text: root.text()
+
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            pos_hint: {'x': 0.1 + 6 / root.ww(), 'y': 0.95 + 6 / root.hh()}
+            size_hint: 0.45 - 12 / root.ww(), 0.05 - 12 / root.hh()
+            text: 'Обновления'
+            on_press: root.update(0)
+            background_normal: ''
+            background_color: 224 / 255, 242 / 255, 241 / 255, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 6
+                    rectangle: self.x, self.y, self.width, self.height
+        Button:
+            font_name: 'Raleway-Medium.ttf'
+            pos_hint: {'x': 0.55 + 6 / root.ww(), 'y': 0.95 + 6 / root.hh()}
+            size_hint: 0.45 - 12 / root.ww(), 0.05 - 12 / root.hh()
+            text: 'Документация'
+            on_press: root.update(1)
+            background_normal: ''
+            background_color: 0.7, 0.87, 0.86, 1
+            color: 2 / 255, 52 / 255, 54 / 255, 1
+            canvas.before:
+                Color:
+                    rgba: 0, 96 / 255, 100 / 255, 1
+                Line:
+                    width: 6
+                    rectangle: self.x, self.y, self.width, self.height
+
+        Button:
+            id: exit
+            pos_hint: {'x': 0, 'y': 0.95}
+            size_hint: 0.1, 0.05
+            on_press: root.ggg()
+            canvas:
+                Rectangle:
+                    source: 'back.png'
+                    pos: self.pos
+                    size: self.size
+
+<d_copy>:
+    Button:
+        pos_hint: {'x': 0.75 - 2 / root.ww(), 'y': 0.95 - 2 / root.hh()}
+        size_hint: 0.25, 0.05
+        on_press: root.copy_text()
+        canvas:
+            Rectangle:
+                source: 'copy.jpg'
+                pos: self.pos
+                size: self.size
